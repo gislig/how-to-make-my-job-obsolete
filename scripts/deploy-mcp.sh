@@ -5,7 +5,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 RG="${1:?usage: deploy-mcp.sh <resource-group> [image-tag]}"
-export IMAGE_TAG="${2:-1.0.0}"
+export IMAGE_TAG="${2:-1.0.2}"
 
 # One key per client, so each can be rotated on its own and the audit log shows who called.
 GROK_KEY=$(openssl rand -base64 36 | tr -d '/+=' )

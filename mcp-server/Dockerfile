@@ -1,4 +1,4 @@
-# Infra agent MCP server. Build in Azure with: az acr build -r <registry> -t infra-agent-mcp:1.0.0 mcp-server
+# Infra agent MCP server. Build in Azure with: az acr build -r <registry> -t infra-agent-mcp:1.0.2 mcp-server
 FROM python:3.13-slim
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PORT=8000
 WORKDIR /app

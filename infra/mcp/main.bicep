@@ -19,7 +19,7 @@ param location string = resourceGroup().location
 param deployApp bool = false
 
 @description('Image tag built with az acr build.')
-param imageTag string = '1.0.0'
+param imageTag string = '1.0.2'
 
 @description('API keys as "client:key" pairs, comma separated, each key at least 32 characters. Example: grokbot:<key>,sre-agent:<key2>')
 @secure()

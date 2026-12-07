@@ -2,7 +2,7 @@
 
 Every rule below uses only syntax and tool names documented in
 [Tool access policies in Azure SRE Agent](https://learn.microsoft.com/azure/sre-agent/tool-access-policies)
-and [MCP connectors](https://learn.microsoft.com/azure/sre-agent/mcp-connectors) (checked 25 Nov 2026).
+and [MCP connectors](https://learn.microsoft.com/azure/sre-agent/mcp-connectors) (checked 7 Dec 2026).
 
 ## Global tool access policy
 
